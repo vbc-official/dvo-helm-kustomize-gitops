@@ -1,0 +1,17 @@
+{
+  "name": "dvo-helm-kustomize-gitops",
+  "displayName": "GitOps Continuous Delivery with Helm, Kustomize, and ArgoCD (Triển khai GitOps liên tục với Helm, Kustomize và ArgoCD)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-helm-kustomize-gitops",
+  "homepage": "https://github.com/vbc-official",
+  "description": "GitOps Continuous Delivery with Helm, Kustomize, and ArgoCD | Triển khai GitOps liên tục với Helm, Kustomize và ArgoCD - Tổ chức pipeline phân phối GitOps khai báo bằng Helm chart",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-helm-kustomize-gitops (Triển khai GitOps liên tục với Helm, Kustomize và ArgoCD) to my current task",
+    "Validate inputs and checklist for dvo-helm-kustomize-gitops"
+  ]
+}
